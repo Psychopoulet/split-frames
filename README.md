@@ -16,7 +16,7 @@ Split Buffer frames from streams
 ## Installation
 
 ```bash
-$ npm install split-frames
+$ bun add split-frames
 ```
 
 ## Doc
@@ -260,7 +260,7 @@ stream.push(Buffer.from([ 0x51, 0x24, STX, 0x20, 0x21, 0x22, 0x24, ETX, 0x07, 0x
 ## Tests
 
 ```bash
-$ npm run-script tests
+$ bun run tests
 ```
 
 ## License
